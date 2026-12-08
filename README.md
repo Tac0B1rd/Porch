@@ -8,6 +8,8 @@ This is where Wally World's installers live. The app's code is kept elsewhere; t
 
 Once installed, Wally World updates itself from here. Each release also lists SHA256 checksums (`SHA256SUMS.txt`) if you want to check your download.
 
-Windows may say the installer is from an unknown publisher (it isn't code-signed). Choose **More info → Run anyway**. On a Mac, right-click the app and choose **Open** the first time.
+The installers aren't code-signed, so your computer will be cautious the first time:
+- **Windows** may show "Windows protected your PC". Choose **More info → Run anyway**.
+- **Mac** may say it can't check the app for malicious software. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**.
 
 Wally World is a free fan tool for Star Citizen. It isn't affiliated with any real store or with Cloud Imperium Games.
